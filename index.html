@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1160">
+  <title>일주 운세 | 생일 8자리로 보는 나의 일주</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home" class="theme-home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        일주 운세
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="index.html" data-nav="home">홈</a>
+        <a href="overall.html" data-nav="overall">전체운</a>
+        <a href="study.html" data-nav="study">학업운</a>
+        <a href="love.html" data-nav="love">연애운</a>
+        <a href="people.html" data-nav="people">대인운</a>
+        <a href="money.html" data-nav="money">금전운</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">양력 생일 8자리로 보는 운세</p>
+      <h1>나의 일주로 보는<br>2026년과 2027년 운세</h1>
+      <p class="hero-desc">사주에서 태어난 날을 나타내는 두 글자를 일주라고 합니다. 생일을 입력하면 60가지 일주 가운데 나의 일주를 계산하고, 전체운·학업운·연애운·대인운·금전운을 페이지별로 보여 드립니다.</p>
+    </section>
+
+    <section class="input-card">
+      <form id="birth-form" novalidate>
+        <label for="birth-input">양력 생년월일 8자리</label>
+        <div class="input-row">
+          <input id="birth-input" name="birth" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="20000101" aria-describedby="birth-preview form-message">
+          <button class="primary-button" type="submit">내 운세 보기</button>
+        </div>
+        <p id="birth-preview" class="form-hint">예: 2000년 1월 1일생이면 20000101 또는 2000/01/01</p>
+        <p id="form-message" class="form-message" role="alert"></p>
+      </form>
+
+      <div id="recent-box" class="recent-box" hidden>
+        <span class="recent-label">최근 입력</span>
+        <strong data-field="recent-text"></strong>
+        <a data-link="overall" href="overall.html">결과 다시 보기 →</a>
+      </div>
+    </section>
+
+    <section class="guide">
+      <h2>이렇게 이용하세요</h2>
+      <ol class="steps">
+        <li><strong>생일 입력</strong><span>양력 생년월일 8자리를 입력합니다.</span></li>
+        <li><strong>일주 확인</strong><span>60가지 일주 가운데 나의 일주가 계산됩니다.</span></li>
+        <li><strong>운세 읽기</strong><span>상단 메뉴에서 궁금한 운을 골라 읽고, 결과를 복사해 공유합니다.</span></li>
+      </ol>
+    </section>
+
+    <section class="guide">
+      <h2>볼 수 있는 운세</h2>
+      <div class="tile-grid five">
+        <a class="fortune-tile tile-overall" data-link="overall" href="overall.html"><strong>전체운</strong><span>삶 전반의 흐름</span></a>
+        <a class="fortune-tile tile-study" data-link="study" href="study.html"><strong>학업운</strong><span>공부 스타일과 시험운</span></a>
+        <a class="fortune-tile tile-love" data-link="love" href="love.html"><strong>연애운</strong><span>연애 성향과 인연</span></a>
+        <a class="fortune-tile tile-people" data-link="people" href="people.html"><strong>대인운</strong><span>사람 관계와 협력</span></a>
+        <a class="fortune-tile tile-money" data-link="money" href="money.html"><strong>금전운</strong><span>재물 성향과 돈의 흐름</span></a>
+      </div>
+      <p class="guide-note">각 운세는 일주의 일반적인 성향, 2026년 병오년 운, 2027년 정미년 운 세 부분으로 구성됩니다.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>운세 글은 AI(Claude)로 미리 생성한 오락용 콘텐츠입니다. 재미로만 참고해 주세요.</p>
+      <p>양력 생일 기준 · 일주 60가지 × 운세 5종</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/ilju.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

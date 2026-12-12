@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1160">
+  <title>학업운 | 일주 운세</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="study" class="theme-study">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        일주 운세
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="index.html" data-nav="home">홈</a>
+        <a href="overall.html" data-nav="overall">전체운</a>
+        <a href="study.html" data-nav="study">학업운</a>
+        <a href="love.html" data-nav="love">연애운</a>
+        <a href="people.html" data-nav="people">대인운</a>
+        <a href="money.html" data-nav="money">금전운</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+      <section class="summary-card">
+        <div class="summary-top">
+          <span class="summary-label"><span class="dot"></span>학업운</span>
+          <span class="summary-years">2026 병오년 · 2027 정미년</span>
+        </div>
+        <h1 data-field="ilju-name">나의 일주</h1>
+        <p class="summary-meta"><span data-field="birth"></span><span data-field="elements"></span></p>
+      </section>
+      <p class="page-error" data-field="error" hidden></p>
+      <section class="fortune-section" data-part="trait">
+        <span class="section-tag">성향</span>
+        <h2 class="section-title"></h2>
+        <p class="section-body"></p>
+      </section>
+      <section class="fortune-section" data-part="y2026">
+        <span class="section-tag">2026 병오년</span>
+        <h2 class="section-title"></h2>
+        <p class="section-body"></p>
+      </section>
+      <section class="fortune-section" data-part="y2027">
+        <span class="section-tag">2027 정미년</span>
+        <h2 class="section-title"></h2>
+        <p class="section-body"></p>
+      </section>
+      <div class="actions">
+        <button id="copy-button" class="copy-button" type="button">결과 전체 복사하기</button>
+        <p class="actions-hint">이 페이지의 세 부분이 모두 클립보드에 복사됩니다.</p>
+      </div>
+      <nav class="pager" aria-label="운세 페이지 이동">
+        <a class="pager-link" data-link="overall" href="overall.html">← 전체운</a>
+        <a class="pager-link" data-link="love" href="love.html">연애운 →</a>
+      </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>운세 글은 AI(Claude)로 미리 생성한 오락용 콘텐츠입니다. 재미로만 참고해 주세요.</p>
+      <p>양력 생일 기준 · 일주 60가지 × 운세 5종</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/saju-data.js"></script>
+  <script src="js/ilju.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/page.js"></script>
+</body>
+</html>

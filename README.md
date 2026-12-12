@@ -71,7 +71,7 @@ saju-site/
 
 ## 배포
 
-- 배포 주소: (Vercel 배포 후 입력)
+- 배포 주소: https://aiasignment3.vercel.app/
 - 배포 방법
   - GitHub 저장소에 전체 파일 올리기
   - Vercel에서 Add New → Project → 저장소 선택
